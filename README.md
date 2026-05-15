@@ -25,7 +25,7 @@ nmcli connection add type wifi ssid "WIFI-UFV2" \
   802-1x.system-ca-certs no
 ```
 
-> ⚠️ Use as mesmas credenciais do portal acadêmico / SIG@UFV.
+> ⚠️ Use as mesmas credenciais do portal acadêmico.
 
 ---
 
